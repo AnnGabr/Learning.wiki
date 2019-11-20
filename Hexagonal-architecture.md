@@ -1,4 +1,4 @@
-## Hexagonal architecture
+## [Hexagonal architecture](https://tpierrain.blogspot.com/2016/04/hexagonal-layers.html)
 
 - the essence is that the application is broken up into two regions: `inside and outside`
 - `inside` region contains all of the `domain concepts`
